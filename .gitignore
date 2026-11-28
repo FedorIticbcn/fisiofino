@@ -28,8 +28,10 @@ logs/
 # Operating systems
 .DS_Store
 Thumbs.db
+*.zip
 
 # Environment and secrets
 .env
 .env.*
 *.local
+conn.properties
