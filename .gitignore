@@ -34,4 +34,5 @@ Thumbs.db
 .env
 .env.*
 *.local
-conn.properties
+# Database configuration
+src/main/resources/conn.properties
