@@ -41,4 +41,4 @@ Aquestes millores són una proposta de disseny; l'aplicació manté l'esquema or
 
 ## Vídeo explicatiu
 
-Pendent d'afegir l'enllaç al vídeo de demostració.
+L'enllaç al vídeo de demostració: https://youtu.be/9X9cfv4sh88
